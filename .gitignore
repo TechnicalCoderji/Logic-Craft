@@ -3,3 +3,4 @@ __pycache__/
 # Ignore everything inside Craft
 /craft/*
 !/craft/.gitkeep
+/venv
