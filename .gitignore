@@ -1,3 +1,5 @@
 __pycache__/
-craft/*
-!craft/
+
+# Ignore everything inside Craft
+/craft/*
+!/craft/.gitkeep
